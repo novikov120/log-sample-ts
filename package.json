@@ -1,0 +1,17 @@
+{
+  "name": "log-sample-ts",
+  "version": "0.1.0",
+  "description": "Keeps the start and end lines of a log and samples lines in the middle.",
+  "type": "module",
+  "main": "src/index.js",
+  "exports": "./src/index.js",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [],
+  "license": "MIT",
+  "dependencies": {}
+}
