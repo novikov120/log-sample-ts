@@ -48,3 +48,10 @@ of potentially missing a rare line that a random sample might have caught.
 - The middle sample is biased toward earlier lines because the stride is
   floored. If you need an even spread including the last middle line, choose a
   larger `maxSamples`.
+
+## Design notes
+
+The window stores values eagerly rather than keeping running aggregates. Running
+sums drift with floating point over long streams, and recomputing from a small
+buffer is cheap enough that the drift is not worth the speed.
+
